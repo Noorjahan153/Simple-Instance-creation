@@ -12,18 +12,23 @@ Step 2: Go to Instances
 Step 3: Configure the EC2 Instance
 1  Name the Instance
 - Enter a name for your EC2 instance (e.g., My-First-EC2).
+  
 2️ Choose an Amazon Machine Image (AMI)
 - Select Amazon Linux 2 or Amazon Linux 2023 (Free Tier eligible).
+  
 3️ Choose Instance Type
 - Select t2.micro (1 GB memory – Free Tier eligible).
+  
 4️ Create or Select a Key Pair
 - Choose an existing key pair or create a new one.
 - Download and save the .pem file securely (required for SSH access).
+  
 5️ Configure Network Settings (Security Group)
 - Allow required traffic:
 - SSH (Port 22) – for Linux login
 - HTTP (Port 80) – optional (for web server)
 - Set source as My IP or Anywhere (based on use case).
+  
 6️ Configure Storage
 - Default storage (8 GB gp3) is sufficient for basic usage.
 
